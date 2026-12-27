@@ -1,5 +1,7 @@
 # AI-Based Student Performance Prediction and Improvement Agent
 
+**Live demo:** https://student-performance-agent-ryuwqitpd29maq9j4dxll5.streamlit.app/
+
 A web app that predicts a student's final score and suggests what to improve.
 
 ## Features
